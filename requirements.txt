@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+streamlit
+requests
+pdfplumber
+chromadb
+sentence-transformers
+rank-bm25
+langchain-text-splitters
+groq
+pydantic
+pytest
+httpx

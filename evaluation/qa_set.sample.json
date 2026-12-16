@@ -1,0 +1,20 @@
+[
+  {
+    "company": "apple",
+    "question": "What are Apple's main product segments?",
+    "expected_keywords": ["iPhone", "Mac", "iPad", "Services", "Wearables"],
+    "min_match": 2
+  },
+  {
+    "company": "apple",
+    "question": "What risks does Apple disclose related to supply chain?",
+    "expected_keywords": ["supply", "components", "manufacturing", "suppliers"],
+    "min_match": 2
+  },
+  {
+    "company": "apple",
+    "question": "How does Apple return capital to shareholders?",
+    "expected_keywords": ["repurchase", "dividend", "buyback", "share"],
+    "min_match": 2
+  }
+]
